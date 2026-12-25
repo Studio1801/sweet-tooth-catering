@@ -1,0 +1,5 @@
+.st-data
+.env
+.env.*
+dist
+node_modules

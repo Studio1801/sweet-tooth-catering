@@ -1,0 +1,6 @@
+.env
+.env.*
+.st-data/
+.vercel/
+dist/
+node_modules/

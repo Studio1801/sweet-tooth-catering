@@ -1,0 +1,14 @@
+{
+  "name": "sweet-tooth-catering",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node --env-file-if-exists=.env scripts/serve.mjs",
+    "start": "node --env-file-if-exists=.env scripts/serve.mjs"
+  },
+  "dependencies": { "@vercel/blob": "^3.0.0" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}
