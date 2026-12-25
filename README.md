@@ -12,7 +12,7 @@ To deploy on Vercel, import this repo, choose the "Other" framework preset and l
 
 ## Files
 
-- `index.html`: the whole site. In the script at the bottom, edit `M` for menu items and prices, `F` for the cheesecake photos and `H` for opening hours (minutes past midnight).
+- `index.html`: the whole site. In the script at the bottom, edit `M` for menu items and prices, `B` for the menu headings and photos, `SIG` for starred signatures, `F` for the cheesecake photos and `H` for opening hours (minutes past midnight).
 - `img/`: food photos
 - The hero lettering is custom SVG inside `index.html`: one drawing for wide screens, one for phones. Changing its words means redrawing it.
 - `fonts/`: Caprasimo and Libre Franklin, with their licenses
