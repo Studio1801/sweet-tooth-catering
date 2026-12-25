@@ -14,4 +14,4 @@ To deploy on Vercel, import this repo, choose the "Other" framework preset and l
 
 - `index.html`: the whole site. Edit the `M` array for menu items and prices, `F` for the flavor picker, and `H` for opening hours (minutes past midnight). All three are in the script at the bottom.
 - `img/`: food photos
-- `fonts/`: Archivo, Barlow and Old Standard TT, with their licenses
+- `fonts/`: Bodoni Moda and Hanken Grotesk, with their licenses
