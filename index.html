@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sweet Tooth website</title>
+<meta name="claude:search" content="Draft website for The Sweet Tooth & Catering, a Brooklyn bakery and caterer. Visitors browse catering packages, photo sections and the full menu with prices, then call to order. Opens on a dark full-width strawberry cheesecake photo under one giant headline, then cream sections with heavy wide headlines and olive and yellow blocks. Also called a restaurant, bakery or catering landing page.">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(fonts/oldstandard-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+:root{color-scheme:light;--bg:#fffaf5;--ink:#262724;--soft:#55534d;--orange:#ff5324;--green:#51591b;--yellow:#fdc34e;--m:clamp(16px,3.44vw,44px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17.5px/1.54 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+h1,h2,h3,.btn,.logo,dt{font-family:Archivo,"Arial Black",Arial,sans-serif;font-stretch:114%;font-weight:700;letter-spacing:-.035em}
+h2{font-size:clamp(30px,3.3vw,42px);line-height:1.02;text-transform:uppercase}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:var(--m)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;font-size:13.5px;letter-spacing:-.02em;text-transform:uppercase;text-decoration:none;white-space:nowrap;background:var(--orange);color:#fff;transition:filter .15s}
+.btn:hover{filter:brightness(.92)}
+.btn.y{background:var(--yellow);color:var(--ink)}
+.btn.g{background:var(--green);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid #77756e}
+header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:74px}
+.logo{display:inline-flex;align-items:center;gap:5px;justify-self:start;font-size:27px;letter-spacing:-.05em;text-decoration:none;white-space:nowrap}
+.logo svg{width:30px;height:30px;margin-top:-5px}
+nav{display:flex;gap:44px;font-size:15px}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a[aria-current]{font-family:Archivo,Arial,sans-serif;font-stretch:112%;font-weight:700;letter-spacing:-.03em}
+.call{justify-self:end;background:none;color:var(--ink);border:1px solid var(--ink);gap:8px;padding:0 17px;font-size:15px;text-transform:none;min-height:46px}
+.call svg{width:16px;height:16px}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr auto;padding-top:12px}.logo{font-size:22px}.logo svg{width:25px;height:25px}nav{grid-column:1/-1;order:3;justify-content:space-between;gap:12px;padding-block:4px}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#home" aria-label="The Sweet Tooth, home">SWEET<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#ff5324" d="M5 17h22l-3.2 12.2a2 2 0 0 1-2 1.5H10.200a2 2 0 0 1-2-1.500z"/><path fill="#ff5324" d="M16 4.500c4 0 6 2.300 6.200 4.700 3.500.1 5.800 2.500 5.800 5.800H4c0-3.300 2.300-5.700 5.800-5.800C10 6.800 12 4.500 16 4.500z"/><circle fill="#ff5324" cx="16" cy="3" r="2.300"/><path stroke="#fffaf5" stroke-width="1.500" d="M12 19.500l1.200 9M20 19.500l-1.200 9"/></svg>TOOTH</a>
+  <nav aria-label="Main"><a href="#home" aria-current="page">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#catering">Catering</a></nav>
+  <a class="btn call" href="tel:+17185742580"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.600 2 3.300 3.600C2.300 4.100 1.900 5.200 2 6.300c.9 8.300 7.400 14.800 15.700 15.700 1.100.1 2.200-.3 2.700-1.300L22 17.400l-5.200-3.500-2.700 2.300a13.500 13.500 0 0 1-6.300-6.300l2.300-2.700z"/></svg>Order</a>
+</div></header>
+
+<main id="homeview">
+<style>
+.hero{background:#212226;color:var(--bg);container-type:inline-size;overflow:clip}
+.hero .in{max-width:1280px;margin-inline:auto;padding:clamp(26px,3cqw,40px) var(--m) 0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:40px;position:relative;z-index:1}
+.hero h1{grid-column:1/-1;font-size:min(12.020cqw,154px);line-height:.880;letter-spacing:-.055em;font-weight:800;margin-left:-.045em;white-space:nowrap}
+.hero em{font:italic 400 min(5.600cqw,72px)/1.020 "Old Standard TT","Bodoni MT",Georgia,serif;margin-top:20px}
+.hero .side{margin-top:26px}
+.hero .side p{font-size:18.500px;line-height:1.480;color:#f1ece4}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.acts .btn{min-height:52px;font-size:14.500px}
+.btn.c{background:var(--bg);color:var(--ink)}
+.hero .shot{margin-top:-8cqw;height:min(54cqw,820px);-webkit-mask:linear-gradient(#0000,#000 24%);mask:linear-gradient(#0000,#000 24%)}
+.hero .shot img{object-position:50% 24%}
+.pk{margin-top:75px}
+@container(max-width:760px){
+.hero .body{display:flex;flex-direction:column}
+.hero .in{display:contents}
+.hero .in>*{margin-inline:var(--m);position:relative;z-index:1}
+.hero .in>h1{margin:30px 0 0 calc(var(--m) - .7cqw)}
+.hero .side{order:3;margin-block:26px 40px}
+.hero .shot{order:2}
+.acts .btn{padding-inline:16px}
+.hero h1 span{display:block}
+.hero h1 span:first-child{font-size:19.700cqw}
+.hero h1 span:last-child{font-size:28.300cqw;line-height:.800}
+.hero em{font-size:7.250cqw;margin-top:14px}
+.hero .shot{height:88cqw;margin-top:-13cqw}
+.hero .shot img{object-position:50% 45%}
+}
+</style>
+<section class="hero" id="home"><div class="body">
+  <div class="in">
+    <h1><span>CHEESE</span><span>CAKE</span></h1>
+    <em>worth crossing Brooklyn for.</em>
+    <div class="side"><p>Sweet potato is the famous one, but don't sleep on the strawberry, key lime or red velvet. Shakoor has been baking in Bed-Stuy since 1999.</p><div class="acts"><a class="btn" href="tel:+17185742580">Call (718) 574-2580</a><a class="btn c" href="#desserts">See flavors</a></div></div>
+  </div>
+  <div class="shot"><img src="img/strawberry.webp" width="1984" height="1984" alt="Two cheesecakes with crumb crusts, piled with glazed strawberries and blueberries"></div>
+</div></section>
+
+<style>
+.pk{margin-top:75px;scroll-margin-top:24px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:47px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--green);color:#f3f1e2}
+.card .ph{aspect-ratio:385/260;position:relative}.card .ph img{position:absolute;inset:0}
+.card h3{align-self:flex-start;margin:-28px 36px 0;padding:0 18px;background:var(--orange);color:#fff;font-size:clamp(20px,1.950vw,25px);line-height:57px;letter-spacing:-.04em;position:relative;white-space:nowrap}
+.card dl{padding:40px 36px 42px;display:grid;gap:7px}
+.card dl div{display:flex;gap:8px}
+.card dt{font-size:16.500px;color:#fff;flex:none}
+@media(max-width:1020px){.card h3{margin-inline:20px}.card dl{padding:30px 20px 32px}}
+@media(max-width:860px){.cards{grid-template-columns:1fr}.head{margin-bottom:28px}.card .ph{aspect-ratio:16/10}}
+</style>
+<section class="wrap pk" id="catering">
+  <div class="head"><h2>Our packages</h2><a class="btn y" href="#menu">View more</a></div>
+  <div class="cards">
+    <article class="card"><div class="ph"><img src="img/platter.jpg" alt="Party platter of shrimp skewers and croquettes on kale"></div><h3>Food Only</h3><dl><div><dt>Price:</dt><dd>Call for a quote</dd></div><div><dt>Guests:</dt><dd>Tell us your head count</dd></div><div><dt>Details:</dt><dd>Your menu, cooked and packed for the event, no servers</dd></div></dl></article>
+    <article class="card"><div class="ph"><img src="img/plate.jpg" alt="Grilled shrimp with green beans and red garlic mashed potatoes"></div><h3>Full Service</h3><dl><div><dt>Price:</dt><dd>Call for a quote</dd></div><div><dt>Guests:</dt><dd>Tell us your head count</dd></div><div><dt>Details:</dt><dd>Your menu, plus servers to look after your guests</dd></div></dl></article>
+    <article class="card"><div class="ph"><img src="img/velvet.jpg" alt="Small red velvet cake with cream cheese frosting" style="object-position:50% 58%"></div><h3>Bakery Sweets</h3><dl><div><dt>Price:</dt><dd>$7 slices, $8 squares</dd></div><div><dt>Loaves:</dt><dd>$18 pound cakes</dd></div><div><dt>Details:</dt><dd>Cakes, cheesecakes, banana pudding and peach cobbler</dd></div></dl></article>
+  </div>
+</section>
+
+<style>
+.row{display:grid;grid-template-columns:350fr 349fr 415fr;column-gap:18px;margin-top:90px}
+.row .col{display:grid;gap:18px;grid-template-rows:repeat(3,177px)}
+.row .big{grid-template-rows:repeat(2,1fr);position:relative}
+.row .col>div{position:relative;overflow:hidden}.row .col>div img{position:absolute;inset:0}
+.row .big .btn{position:absolute;right:0;bottom:0}
+.txt{align-self:center;text-align:center;padding-inline:24px;display:grid;justify-items:center;gap:26px;font-size:17px}
+.txt h2{color:var(--green)}
+.txt .btn{min-width:130px}
+.row.flip{grid-template-columns:415fr 349fr 350fr}
+@media(max-width:860px){.row,.row.flip{grid-template-columns:1fr 1fr;gap:12px;margin-top:64px}.txt{grid-column:1/-1;order:-1;padding:0 8px 16px;gap:18px}.row .col{gap:12px;grid-template-rows:repeat(3,clamp(110px,26vw,190px))}.row .big{grid-template-rows:1fr 1fr}.row .big .btn{padding-inline:12px;font-size:12.500px}}
+</style>
+<div class="wrap">
+  <section class="row">
+    <div class="txt"><h2>Desserts</h2><p>Cheesecake squares, cakes by the slice, pound cake loaves and banana pudding, all homemade.</p><a class="btn" href="#desserts">View more</a></div>
+    <div class="col"><div><img src="img/pudding.jpg" alt="Banana pudding cups with toasted meringue"></div><div><img src="img/pies.jpg" alt="Lattice-topped berry pies"></div><div><img src="img/cupcakes.jpg" alt="Red velvet cupcakes seen from above"></div></div>
+    <div class="col big"><div><img src="img/bundt.jpg" alt="Red velvet marble bundt cake with icing"></div><div><img src="img/sampler.jpg" alt="Four mini cheesecakes on a white plate"></div><a class="btn y" href="https://www.instagram.com/thesweettoothandcatering/">Explore more photos</a></div>
+  </section>
+  <section class="row flip">
+    <div class="col big"><div><img src="img/grits.jpg" alt="Fried shrimp and buttery grits on a blue plate" style="object-position:50% 30%"></div><div><img src="img/toast.jpg" alt="French toast with eggs and strawberries"></div></div>
+    <div class="col"><div><img src="img/croquettes.jpg" alt="Golden cod fish croquettes"></div><div><img src="img/sandwich.jpg" alt="Sandwich being filled in the kitchen" style="object-position:50% 62%"></div><div><img src="img/veggie.jpg" alt="Vegetable platter with dip"></div></div>
+    <div class="txt"><h2>Savory menu</h2><p>Po'boys, shrimp and grits, and soul food sides, with breakfast served all day.</p><a class="btn" href="#breakfast">View more</a></div>
+  </section>
+  <section class="row">
+    <div class="txt"><h2>Custom cakes</h2><p>Birthdays, Pride, game day. Call with your date and your idea, and we'll talk flavors.</p><a class="btn" href="tel:+17185742580">Call to order</a></div>
+    <div class="col"><div><img src="img/greencake.jpg" alt="Green ombre frosted cake on a stand"></div><div><img src="img/sportscake.jpg" alt="Birthday cake decorated with sports balls and stars" style="object-position:50% 40%"></div><div><img src="img/rainbow.jpg" alt="Close view of rainbow cake layers"></div></div>
+    <div class="col big"><div><img src="img/cheesepie.jpg" alt="Whole sweet potato cheesecake with whipped cream"></div><div><img src="img/cherry.jpg" alt="Cherry filling being mixed in a steel bowl"></div><a class="btn y" href="https://www.instagram.com/thesweettoothandcatering/">Explore more photos</a></div>
+  </section>
+</div>
+
+<style>
+.cta{display:grid;grid-template-columns:61fr 39fr;margin-top:45px;min-height:480px;background:var(--yellow)}
+.cta .pic{position:relative}.cta .pic img{position:absolute;inset:0}
+.cta .say{padding:86px var(--m) 72px 56px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:48px}
+.cta h2{font-size:clamp(32px,3.350vw,46px);line-height:1.220;max-width:9.500em}
+@media(max-width:760px){.cta{grid-template-columns:1fr;margin-top:64px}.cta .pic{aspect-ratio:16/10}.cta .say{padding:44px var(--m) 52px;gap:28px}}
+</style>
+<section class="cta"><div class="pic"><img src="img/poboy.jpg" alt="Shrimp po'boy with slaw on a white plate"></div><div class="say"><h2>Pick your favorites and call in your order.</h2><a class="btn g" href="tel:+17185742580">Call (718) 574-2580</a></div></section>
+</main>
+
+<main id="menuview" hidden>
+<style>
+.mtop{padding-top:53px}
+.mtop h1{font-size:clamp(40px,5.700vw,73px);line-height:1.095;letter-spacing:-.045em}
+.mtop h1 em{font:italic 400 1.080em/1 "Old Standard TT",Georgia,serif;letter-spacing:0}
+.mtop p{color:var(--soft);margin-top:18px}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.sec{margin-top:64px;scroll-margin-top:24px}
+.sec h2{color:var(--green);padding-bottom:18px;border-bottom:1px solid #77756e}
+.sec ul{list-style:none;columns:2;column-gap:56px;margin-top:12px}
+.sec li{break-inside:avoid;display:grid;grid-template-columns:1fr auto;gap:0 20px;padding:11px 0;border-bottom:1px solid #e9e0d2}
+.sec li b{font-weight:600}.sec li small{grid-column:1;font-size:15px;line-height:1.400;color:var(--soft)}
+#menuview{padding-bottom:90px}
+@media(max-width:760px){.sec ul{columns:1}}
+</style>
+<div class="wrap" id="menu">
+  <div class="mtop"><h1>THE FULL <em>Menu</em></h1><p>The menu changes with what's available, so call ahead if you have your heart set on something.</p><div class="jump"><a class="btn" href="#desserts">Desserts</a><a class="btn" href="#breakfast">Breakfast</a><a class="btn" href="#sandwiches">Sandwiches</a><a class="btn" href="#sides">Sides</a><a class="btn" href="#soups">Soups and drinks</a></div></div>
+  <div id="list"></div>
+</div>
+</main>
+
+<style>
+footer{background:var(--green);color:#f3f1e2}
+footer .wrap{display:grid;grid-template-columns:1.500fr 1fr 1fr;gap:40px 64px;padding-block:64px 32px}
+footer h2{font-size:30px;color:#fff;margin-bottom:16px}
+footer h3{font-size:17px;color:#fff;margin-bottom:12px}
+footer p+p{margin-top:12px}
+footer .hrs{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
+footer .end{grid-column:1/-1;border-top:1px solid #ffffff40;padding-top:20px;font-size:15px}
+footer a{text-underline-offset:4px;overflow-wrap:anywhere}
+@media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}footer .ab{grid-column:1/-1}}
+@media(max-width:520px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer id="about"><div class="wrap">
+  <div class="ab"><h2>About us</h2><p>The Sweet Tooth started in a home kitchen and grew into the shop on Marcus Garvey Blvd. Our founder and head chef has more than 40 years in the business, and he still does the baking.</p><p>Nextdoor Neighborhood Fave, 2025.</p></div>
+  <div><h3>Visit</h3><p>376 Marcus Garvey Blvd<br>Brooklyn, NY 11221</p><p><a href="tel:+17185742580">(718) 574-2580</a><br><a href="mailto:info@thesweettoothandcatering.com">info@thesweettoothandcatering.com</a></p></div>
+  <div><h3>Hours</h3><p class="hrs"><span>Thu to Sat</span><span>12 to 6:30 pm</span><span>Sunday</span><span>12 to 5 pm</span><span>Mon to Wed</span><span>Closed</span></p><p><a href="https://www.instagram.com/thesweettoothandcatering/">Instagram</a></p></div>
+  <p class="end">Design draft for The Sweet Tooth &amp; Catering. Not the live website.</p>
+</div></footer>
+
+<script>
+{
+const M=[
+["desserts","Desserts",[["Sweet Potato Cheesecake Square","$8","Our signature"],["Red Velvet Cheesecake Square","$8"],["Key Lime Cheesecake Square","$8"],["Caramel Pecan Cheesecake Square","$8"],["Oreo Cheesecake Square","$8"],["Strawberry Swirl Cheesecake Square","$8"],["Raspberry Swirl Cheesecake Square","$8"],["Apple Crumb Cheesecake Square","$8"],["Pumpkin Cheesecake Square","$8","Seasonal"],["Four Flavor Cheesecake Sampler","$8"],["Banana Pudding","$8"],["Peach Cobbler Square","$8"],["Red Velvet Cake Slice","$7"],["Double Chocolate Cake Slice","$7"],["Chocolate Marble Cake Slice","$7"],["Lemon Cake Slice","$7"],["Strawberry Cream Cake Slice","$7"],["Coconut Pineapple Cake Slice","$7"],["Coconut Cream Cake Slice","$7"],["Banana Pudding Cake Slice","$7"],["Red Devilish Cake Slice","$7"],["Lemon Pound Cake Loaf","$18"],["Sweet Potato Pound Cake Loaf","$18"],["Chocolate Marble Pound Cake Loaf","$18"]]],
+["breakfast","Breakfast, all day",[["Shrimp & Grits","$14","Add cheese $1, scrambled eggs $3"],["Flounder & Grits","$14","Add cheese $1"],["Catfish & Grits","$14","Add cheese $1, scrambled eggs $3"],["Two Fish Combo & Grits","$15.50","Pick two: shrimp, flounder or catfish. Add cheese $1"],["Buttery Grits","$6.50"],["Buttery Grits with Cheese","$7","Add scrambled eggs $3"],["Grilled Portobello Mushrooms & Grits","$8","Add cheese $1, scrambled eggs $3"],["Egg Sandwich","$6.50","Three scrambled eggs on a buttered brioche bun. Egg whites available"],["Eggs and Italian Sausage","$8","On a grilled, buttered brioche bun"],["Grilled Texas French Toast","$9","Three thick cinnamon slices, butter and maple syrup"],["Texas French Toast with Meat","$13","With beef sausage or beef bacon"]]],
+["sandwiches","Signature sandwiches",[["Shrimp Po'Boy","$16","House favorite"],["Shrimp & Catfish Po'Boy","$17"],["Shrimp & Flounder Po'Boy","$17"],["Catfish Po'Boy","$17"],["Flounder Po'Boy","$17","Small $10"],["Chopped BBQ Chicken Sandwich","$9"],["Pulled Jerk Chicken Sandwich","$9","Hot"],["Grilled Portobello Veggie Sandwich","Ask us","Vegetarian"],["Salmon Burger","$12"],["Pulled Chicken Sliders","$15","Two sliders, jerk and BBQ, on brioche"]]],
+["sides","Sides",[["Fried Jumbo Shrimp","$12","7 pieces"],["Cod Fish Croquettes","$10","2 pieces"],["Catfish Bites","$10"],["Mac & Cheese","$6.50"],["Collard Greens with Kale","$6.50","Vegetarian"],["Whole Green Beans","$6.50","Vegetarian"],["Stir Fried Cabbage","$6.50","Vegetarian"],["Vegetable Medley","$6.50"],["Candied Yams","$6.50"],["Red Garlic Mashed Potatoes","$6.50","Gravy optional"],["Red Bliss Potato Salad","$6.50"],["Sweet Potato Potato Salad","$7"],["Homemade Cole Slaw","$6.50"],["Seasoned Rice","$6.50"],["Vegetarian Chili","$9"],["Vegetarian Chili with Rice","$14"]]],
+["soups","Soups and drinks",[["Corn Chowder","$6","Vegetarian. Shrimp option $8"],["Chicken Noodle Soup","$6"],["Lentil Soup","$6"],["Split Pea Soup","$6","Vegetarian"],["Fresh Brewed Sweet Iced Tea","$4"],["Pomegranate Raspberry Iced Tea","$4"],["Bottled Water","$1"]]]];
+const $=i=>document.getElementById(i);
+$("list").innerHTML=M.map(([id,t,items])=>`<section class="sec" id="${id}"><h2>${t}</h2><ul>${items.map(([n,p,d])=>`<li><b>${n}</b><span>${p}</span>${d?`<small>${d}</small>`:""}</li>`).join("")}</ul></section>`).join("");
+const links=[...document.querySelectorAll("nav a")];
+const go=first=>{
+  const id=location.hash.slice(1)||"home",el=$(id)||$("home"),inMenu=$("menuview").contains(el),shared=id==="about";
+  if(!shared){$("menuview").hidden=!inMenu;$("homeview").hidden=inMenu}
+  const cur=inMenu?"menu":["about","catering"].includes(id)?id:"home";
+  links.forEach(a=>a.hash==="#"+cur?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  if(id==="home"||id==="menu"){if(!first)scrollTo({top:0,behavior:"instant"})}else el.scrollIntoView({behavior:first?"instant":"auto"});
+};
+addEventListener("hashchange",()=>go(false));go(true);
+}
+</script>
+</body>
+</html>
